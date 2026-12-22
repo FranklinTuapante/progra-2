@@ -1,0 +1,2 @@
+
+#1 Franklin Tuapante (lista 35) | a=28 b=28 c=18 niveles=6 postorden=Hugo pasos=3 | analisis 6 de 6 | ejercicios: 1=correcto 2=correcto 3=correcto 4=correcto 5=correcto | 10.0 de 10
